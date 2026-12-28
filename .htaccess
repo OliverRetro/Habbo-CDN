@@ -1,0 +1,4 @@
+# The client runs on another origin and reads image pixels (canvas), so assets need CORS.
+<IfModule headers_module>
+    Header set Access-Control-Allow-Origin "*"
+</IfModule>

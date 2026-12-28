@@ -1,0 +1,33 @@
+# Gamedata at the URLs the client asks for, as Habbo serves it:
+#   gamedata/hashes                         -> hashes2.json
+#   gamedata/<name>[/<version>[/<hash>]]    -> <name>.txt | <name>.xml | <name>.json (first that exists)
+#   gamedata/override/<name>[/...]          -> override/<name>.txt
+#   gamedata/productdata[/...]              -> productdata_xml.xml
+# The version and hash parts are cache-busters; the current file is always served.
+
+# Edits here show at once: the browser revalidates (ETag) instead of keeping an old copy.
+<IfModule headers_module>
+    Header set Cache-Control "no-cache"
+</IfModule>
+
+<IfModule rewrite_module>
+    RewriteEngine On
+
+    RewriteRule ^hashes/?$ hashes2.json [L]
+    RewriteRule ^productdata(/.*)?$ productdata_xml.xml [L]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} ^(.*[/\\]gamedata[/\\](?:override[/\\])?)([A-Za-z0-9_]+)(?:[/\\].*)?$
+    RewriteCond %1%2.txt -f
+    RewriteRule ^((?:override/)?[A-Za-z0-9_]+)(/.*)?$ $1.txt [L]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} ^(.*[/\\]gamedata[/\\](?:override[/\\])?)([A-Za-z0-9_]+)(?:[/\\].*)?$
+    RewriteCond %1%2.xml -f
+    RewriteRule ^((?:override/)?[A-Za-z0-9_]+)(/.*)?$ $1.xml [L]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} ^(.*[/\\]gamedata[/\\](?:override[/\\])?)([A-Za-z0-9_]+)(?:[/\\].*)?$
+    RewriteCond %1%2.json -f
+    RewriteRule ^((?:override/)?[A-Za-z0-9_]+)(/.*)?$ $1.json [L]
+</IfModule>
