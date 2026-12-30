@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<achievements>
+	<achievement id="achievement100001" title="Achievment 1" />
+	<achievement id="achievement100002" title="Achievment 2" />
+	<achievement id="achievement100003" title="Achievment 3" />
+	<achievement id="achievement100004" title="Achievment 4" />
+	<achievement id="achievement100005" title="Achievment 5" />
+	<achievement id="achievement100006" title="Achievment 6" />
+	<achievement id="achievement100007" title="Achievment 7" />
+	<achievement id="achievement100008" title="Achievment 8" />
+	<achievement id="achievement100009" title="Achievment 9" />
+	<achievement id="achievement100010" title="Achievment 10" />
+</achievements>

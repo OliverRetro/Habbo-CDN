@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<favourites>
+	<favourite id="favourite100001" title="Track 1" />
+	<favourite id="favourite100002" title="Track 2" />
+	<favourite id="favourite100003" title="Track 3" />
+	<favourite id="favourite100004" title="Track 4" />
+	<favourite id="favourite100005" title="Track 5" />
+	<favourite id="favourite100006" title="Track 6" />
+	<favourite id="favourite100007" title="Track 7" />
+	<favourite id="favourite100008" title="Track 8" />
+	<favourite id="favourite100009" title="Track 9" />
+	<favourite id="favourite100010" title="Track 10" />
+</favourites>

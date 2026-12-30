@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<cars>
+	<car id="c1" title="Go Go Go Kart" 		flagOffset="0.15,-0.77"	 	avatarOffset="20,0"		avatarType="1"					/>
+	<car id="c2" title="Caddy"				flagOffset="0.15,-0.77"		avatarOffset="20,0"		avatarType="1"					/>
+	<car id="c3" title="Tuk Tuk" 			flagOffset="0.15,-0.72"		avatarOffset="20,0"		avatarType="2"					/>
+	<car id="c4" title="Dune Buggy" 		flagOffset="0.34,-0.6"		avatarOffset="30,0"		avatarType="1"					/>
+	<car id="c5" title="Micro" 				flagOffset="0.15,-0.61"		avatarOffset="30,0"		avatarType="1"					/>
+	<car id="c6" title="Muscle" 			flagOffset="0.15,-0.77"		avatarOffset="30,0"		avatarType="1"					/>
+	<car id="c7" title="Old" 				flagOffset="0.54,-0.62"		avatarOffset="30,0"		avatarType="1"					/>
+	<car id="c8" title="Segwizz" 			flagOffset="0.15,-0.20"		avatarOffset="35,0"		avatarType="2"					/>
+	<car id="c9" title="Tank" 				flagOffset="0.54,-0.52"		avatarOffset="45,0"		avatarType="1"					/>
+	<car id="c10" title="Tractor" 			flagOffset="0.48,-0.56"		avatarOffset="30.0,0"	avatarType="1"					/>
+	<car id="c11" title="UFO" 				flagOffset="0.7,-0.34"	 	avatarOffset="45,0"		avatarType="1"					/>
+	<car id="c12" title="Campster" 			flagOffset="0.35,-0.52"		avatarOffset="20,0"		avatarType="0"					/>
+	<car id="c13" title="Carl The Duck" 	flagOffset="0.9,-0.64"	 	avatarOffset="60.0,0"	avatarType="2"					/>
+	<car id="c14" title="Crash Test Dummy" 	flagOffset="0.15,-0.77"		avatarOffset="30.0,0"	avatarType="1"					/>
+</cars>

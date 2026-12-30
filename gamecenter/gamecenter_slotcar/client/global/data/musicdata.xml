@@ -1,0 +1,57 @@
+<music>
+  <key id="title" >
+    <songs>
+    	<song file="assets/audio/title.mp3" preload="1" />
+    </songs>
+  </key>
+  <key id="menu" >
+    <songs>
+    	<song file="assets/audio/music/habbo_main_menu_v2.mp3" preload="1" />
+    </songs>
+  </key>
+  <key id="garage" >
+    <songs>
+    	<song file="assets/audio/music/habbo_garage.mp3" />
+    </songs>
+  </key>
+  <key id="wait" >
+    <songs>
+    	<song file="assets/audio/music/menu_waiting_for_game_start.mp3" />
+    </songs>
+  </key>
+  <key id="ingame1" >
+    <songs>
+    	<song file="assets/audio/music/ingame_1.mp3" />
+    </songs>
+  </key>
+  <key id="ingame2" >
+    <songs>
+    	<song file="assets/audio/music/ingame_2.mp3" />
+    </songs>
+  </key>
+  <key id="ingame3" >
+    <songs>
+    	<song file="assets/audio/music/ingame_3.mp3" />
+    </songs>
+  </key>
+  <key id="ingame4" >
+    <songs>
+    	<song file="assets/audio/music/ingame_4.mp3" />
+    </songs>
+  </key>
+  <key id="ingame5" >
+    <songs>
+    	<song file="assets/audio/music/ingame_5.mp3" />
+    </songs>
+  </key>
+  <key id="ingame6" >
+    <songs>
+    	<song file="assets/audio/music/habbo_practise_music.mp3" />
+    </songs>
+  </key>
+  <key id="dailyspin" >
+    <songs>
+    	<song file="assets/audio/spin/dailyspin_music.mp3" />
+    </songs>
+  </key>
+</music>

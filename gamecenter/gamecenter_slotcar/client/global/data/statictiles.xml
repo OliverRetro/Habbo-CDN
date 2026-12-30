@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<statictiles>
+	<statictile id="s1" type="scenery" title="Scenery" />
+	<statictile id="s2" type="scenery" title="Scenery" />
+	<statictile id="s3" type="scenery" title="Scenery" />
+	<statictile id="s4" type="scenery" title="Scenery" />
+	<statictile id="s5" type="scenery" title="Scenery" />
+	<statictile id="s6" type="scenery" title="Scenery" />
+	<statictile id="s7" type="scenery" title="Scenery" />
+	<statictile id="s8" type="scenery" title="Scenery" />
+	<statictile id="s9" type="scenery" title="Scenery" />
+	<statictile id="s10" type="scenery" title="Scenery" />
+	
+	<statictile id="s11" type="scenery" title="Scenery" />
+	<statictile id="s12" type="scenery" title="Scenery" />
+	<statictile id="s13" type="scenery" title="Scenery" />
+	<statictile id="s14" type="scenery" title="Scenery" />
+	<statictile id="s15" type="scenery" title="Scenery" />
+	<statictile id="s16" type="scenery" title="Scenery" />
+	<statictile id="s17" type="scenery"  title="Scenery"/>
+	<statictile id="s18" type="scenery"  title="Scenery"/>
+	<statictile id="s19" type="scenery"  title="Scenery"/>
+	<statictile id="s20" type="scenery"  title="Scenery"/>
+	
+	<statictile id="s21" type="scenery" title="Scenery" />
+	<statictile id="s22" type="scenery" title="Scenery" />
+	<statictile id="s23" type="scenery" title="Scenery" />
+	<statictile id="s24" type="scenery" title="Scenery" />
+	<statictile id="s25" type="scenery" title="Scenery" />
+	<statictile id="s26" type="scenery" title="Scenery" />
+	<statictile id="s27" type="scenery"  title="Scenery"/>
+	<statictile id="s28" type="scenery"  title="Scenery"/>
+	<statictile id="s29" type="scenery"  title="Scenery"/>
+	<statictile id="s30" type="scenery"  title="Scenery"/>
+	
+	<statictile id="s31" type="scenery" title="Scenery" />
+	<statictile id="s32" type="scenery" title="Scenery" />
+	<statictile id="s33" type="scenery" title="Scenery" />
+	<statictile id="s34" type="scenery" title="Scenery" />
+	<statictile id="s35" type="scenery" title="Scenery" />
+	<statictile id="s36" type="scenery" title="Scenery" />
+	<statictile id="s37" type="scenery"  title="Scenery"/>
+	<statictile id="s38" type="scenery"  title="Scenery"/>
+	<statictile id="s39" type="scenery"  title="Scenery"/>
+	<statictile id="s40" type="scenery"  title="Scenery"/>
+	
+	<statictile id="s41" type="scenery" title="Scenery" />
+	<statictile id="s42" type="scenery" title="Scenery" />
+	<statictile id="s43" type="scenery" title="Scenery" />
+	<statictile id="s44" type="scenery" title="Scenery" />
+	<statictile id="s45" type="scenery" title="Scenery" />
+	<statictile id="s46" type="scenery" title="Scenery" />
+	<statictile id="s47" type="scenery"  title="Scenery"/>
+	<statictile id="s48" type="scenery"  title="Scenery"/>
+	<statictile id="s49" type="scenery"  title="Scenery"/>
+	<statictile id="s50" type="scenery"  title="Scenery"/>
+	
+	<statictile id="s51" type="scenery" title="Scenery" />
+	<statictile id="s52" type="scenery" title="Scenery" />
+	<statictile id="s53" type="scenery" title="Scenery" />
+	<statictile id="s54" type="scenery" title="Scenery" />
+	<statictile id="s55" type="scenery" title="Scenery" />
+	<statictile id="s56" type="scenery" title="Scenery" />
+	<statictile id="s57" type="scenery" title="Scenery" />
+	<statictile id="s58" type="scenery" title="Scenery" />
+	<statictile id="s59" type="scenery" title="Scenery" />
+	<statictile id="s60" type="scenery" title="Scenery" />
+	
+	<statictile id="s61" type="scenery" title="Scenery" />
+	<statictile id="s62" type="scenery" title="Scenery" />
+	<statictile id="s63" type="scenery" title="Scenery" />
+	<statictile id="s64" type="scenery" title="Scenery" />
+	<statictile id="s65" type="scenery" title="Scenery" />
+	<statictile id="s66" type="scenery" title="Scenery" />
+	<statictile id="s67" type="scenery" title="Scenery" />
+	<statictile id="s68" type="scenery" title="Scenery" />
+	<statictile id="s69" type="scenery" title="Scenery" />
+	<statictile id="s70" type="scenery" title="Scenery" />
+
+	<statictile id="s71" type="scenery" title="Scenery" />
+	<statictile id="s72" type="scenery" title="Scenery" />
+	<statictile id="s73" type="scenery" title="Scenery" />
+	<statictile id="s74" type="scenery" title="Scenery" />
+	<statictile id="s75" type="scenery" title="Scenery" />
+	<statictile id="s76" type="scenery" title="Scenery" />
+	<statictile id="s77" type="scenery" title="Scenery" />
+	<statictile id="s78" type="scenery" title="Scenery" />
+	<statictile id="s79" type="scenery" title="Scenery" />
+	<statictile id="s80" type="scenery" title="Scenery" />
+	
+	<statictile id="s81" type="scenery" title="Scenery" />
+	
+</statictiles>

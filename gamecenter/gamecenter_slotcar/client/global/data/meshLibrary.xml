@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+		<mesh dir="global/assets/game/car/c1/" id="c1" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg"  			clr="0x000000" icon="black" 	/>
+				<style id="s2" title="Blue" src="blue.jpg"  			clr="0x0000cc" icon="blue" 		/>
+				<style id="s3" title="Cyan" src="cyan.jpg"   			clr="0x00cccc" icon="cyan" 		/>
+				<style id="s4" title="Green" src="green.jpg"   		clr="0x00cc00" icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg"   			clr="0xcccccc" icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg"   		clr="0xff3300" icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg"   			clr="0xffcccc" icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg"   		clr="0xcc00cc" icon="purple" />
+				<style id="s9" title="Red" src="red.jpg"   			clr="0xcc0000" icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"   		clr="0xcccc00" icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c2/" id="c2" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c3/" id="c3" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c4/" id="c4" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c5/" id="c5" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c6/" id="c6" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c7/" id="c7" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c8/" id="c8" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c9/" id="c9" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c10/" id="c10" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c11/" id="c11" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c12/" id="c12" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c13/" id="c13" >
+			<styles>
+				<style id="s1" title="Black" src="black.jpg" 		clr="0x000000"	icon="black" />
+				<style id="s2" title="Blue" src="blue.jpg" 			clr="0x0000cc" 	icon="blue" />
+				<style id="s3" title="Cyan" src="cyan.jpg" 			clr="0x00cccc" 	icon="cyan" />
+				<style id="s4" title="Green" src="green.jpg" 		clr="0x00cc00" 	icon="green" />
+				<style id="s5" title="Grey" src="grey.jpg" 			clr="0xcccccc" 	icon="grey" />
+				<style id="s6" title="Orange" src="orange.jpg" 		clr="0xff3300" 	icon="orange" />
+				<style id="s7" title="Pink" src="pink.jpg" 			clr="0xffcccc" 	icon="pink" />
+				<style id="s8" title="Purple" src="purple.jpg" 		clr="0xcc00cc" 	icon="purple" />
+				<style id="s9" title="Red" src="red.jpg" 			clr="0xcc0000" 	icon="red" />
+				<style id="s10" title="Yellow" src="yellow.jpg"		clr="0xcccc00" 	icon="yellow" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/car/c14/" id="c14" >
+			<styles>
+				<style id="s1" title="Grey" src="grey.jpg" 		clr="0x000000"	icon="grey" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/keys/k1/" id="k1" >
+			<styles>
+				<style id="s1" title="Diffuse" src="diffuse.png" clr="0x000000" framecount="1" 		basename="diffuse" 		icon="diffuse" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/fx/fx1/" id="fx1" >
+			<styles>
+				<style id="s0" title="None" src="none.png" clr="0x000000" framecount="5" 			basename="none" 		icon="none" />
+				<style id="s1" title="Bubble" src="bubble1.png" clr="0x000000" framecount="5" 		basename="bubble" 		icon="bubble1" />
+				<style id="s2" title="Fumes" src="fume1.png" clr="0x000000" framecount="5" 			basename="fume"			icon="fume1" />
+				<style id="s3" title="Star" src="star1.png" clr="0x000000" framecount="5" 			basename="star" 		icon="star1" />
+				<style id="s4" title="Party Popper" src="popper1.png" clr="0x000000" framecount="5" basename="popper" 		icon="popper1" />
+				<style id="s5" title="Heart" src="heart1.png" clr="0x000000" framecount="5" 		basename="heart" 		icon="heart1" />
+				<style id="s6" title="Nyan" src="nyan1.png" clr="0x000000" framecount="5" 			basename="nyan" 		icon="nyan1" />
+				<style id="s7" title="Orange Party Popper" src="popperO1.png" clr="0x000000" framecount="5" 			basename="popperO" 		icon="popperO1" />
+				<style id="s8" title="Petals" src="petal1.png" clr="0x000000" framecount="5" 		basename="petal" 		icon="petal1" />
+				<style id="s9" title="Poison" src="poison1.png" clr="0x000000" framecount="5" 		basename="poison" 		icon="poison1" />
+				<style id="s10" title="Purple Party Popper" src="popperP1.png" clr="0x000000" framecount="5" 			basename="popperP" 		icon="popperP1" />
+				<style id="s11" title="Purple Stars" src="starP1.png" clr="0x000000" framecount="5" 			basename="starP" 		icon="starP1" />
+				<style id="s12" title="Skulls" src="skull1.png" clr="0x000000" framecount="5" 		basename="skull" 		icon="skull1" />
+				<style id="s13" title="Smiles" src="smile1.png" clr="0x000000" framecount="5" 		basename="smile" 		icon="smile1" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/flags/f1/" id="f1" >
+			<styles>
+				<style id="s0" title="None" src="none.png" clr="0x000000" framecount="5" 			basename="none" 		icon="none" />
+				<style id="s1" title="Checkered" src="checkered.png" clr="0x000000" framecount="5" 	basename="checkered" 	icon="checkered" />
+				<style id="s2" title="Heart" src="heart.png" clr="0x000000" framecount="5" 			basename="heart"		icon="heart" />
+				<style id="s3" title="Skull" src="skull.png" clr="0x000000" framecount="5" 			basename="skull" 		icon="skull" />
+				<style id="s4" title="Smile" src="smile.png" clr="0x000000" framecount="5" 			basename="smile" 		icon="smile" />
+				<style id="s5" title="Star" src="star.png" clr="0x000000" framecount="5" 			basename="star" 		icon="star" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/powerup/pu2/" id="pu2" >
+			<styles>
+				<style id="s1" title="glue" src="glue.png" 			clr="0x000000"	icon="glue" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/powerup/pu3/" id="pu3" >
+			<styles>
+				<style id="s1" title="mine" src="mine.png" 			clr="0x000000"	icon="mine" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/powerup/pu4/" id="pu4" >
+			<styles>
+				<style id="s1" title="missile" src="missile.png" 	clr="0x000000"	icon="missile" />
+			</styles>
+		</mesh>
+		<mesh dir="global/assets/game/powerup/pu5/" id="pu5" >
+			<styles>
+				<style id="s1" title="rocket" src="rocket.png" 		clr="0x000000"	icon="rocket" />
+			</styles>
+		</mesh>
+</library>

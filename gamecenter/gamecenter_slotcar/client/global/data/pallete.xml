@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<styles>
+	<style id="s1" title="Black" src="black.png"  			clr="0x000000" icon="black" 	/>
+	<style id="s2" title="Blue" src="blue.png"  			clr="0x0000cc" icon="blue" 		/>
+	<style id="s3" title="Cyan" src="cyan.png"   			clr="0x00cccc" icon="cyan" 		/>
+	<style id="s4" title="Green" src="green.png"   			clr="0x00cc00" icon="green" 	/>
+	<style id="s5" title="Grey" src="grey.png"   			clr="0xcccccc" icon="grey" 		/>
+	<style id="s6" title="Orange" src="orange.png"   		clr="0xff3300" icon="orange" 	/>
+	<style id="s7" title="Pink" src="pink.png"   			clr="0xffcccc" icon="pink" 		/>
+	<style id="s8" title="Purple" src="purple.png"   		clr="0xcc00cc" icon="purple" 	/>
+	<style id="s9" title="Red" src="red.png"   				clr="0xcc0000" icon="red" 		/>
+	<style id="s10" title="Yellow" src="yellow.png"   		clr="0xcccc00" icon="yellow" 	/>
+</styles>

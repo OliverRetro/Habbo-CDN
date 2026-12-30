@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metatiles>
+	<metatile id="t1" h="4" v="4" title="1x1 Curve" type="track" spinValue="10" ml="1">
+		<curves>
+			<curve from="0:2" ctl0="1:2" ctl1="2:3"  to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t2"  h="4" v="4" title="1x1 Straight" type="track" ml="4" >
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" spinValue="10" />
+		</curves>
+	</metatile>
+	<metatile id="t6" h="8" v="8" title="2x2 Curve" type="track" spinValue="8" ml="2">
+		<curves>
+			<curve from="0:2" ctl0="3:2" ctl1="6:5"  to="6:8" />
+		</curves>
+	</metatile>
+	<metatile id="t7" h="12" v="12" title="3x3 Curve" type="track" spinValue="7" ml="3" >
+		<curves>
+			<curve from="0:2" ctl0="7:2" ctl1="10:5"  to="10:12" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="0" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="2" />
+		</curves>
+	</metatile>
+	<metatile id="t8" h="16" v="16" title="4x4 Curve" type="track" spinValue="4" ml="4" >
+		<curves>
+			<curve from="0:2" ctl0="6:2" ctl1="14:10"  to="14:16" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="1" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="3" />
+		</curves>
+	</metatile>
+	<metatile id="t9" h="20" v="20" title="Starting Grid" type="track"  spinValue="6" ml="12" >
+		<curves>
+			<curve from="0:10" ctl0="6:10" ctl1="14:10"  to="20:10" />
+		</curves>
+	</metatile>
+
+	
+	
+	
+	<metatile id="t10" h="4" v="4" title="1x1 Curve Dirt" type="track" rv="5" ms="0.4" spinValue="8" ml="10" ss="skid7" >
+		<curves>
+			<curve from="0:2" ctl0="1:2" ctl1="2:3"  to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t11"  h="4" v="4" title="1x1 Straight Dirt" type="track"  rv="5" spinValue="8" ms="0.4"  ss="skid7">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t15" h="8" v="8" title="2x2 Curve Dirt" type="track"  rv="5" spinValue="10"  ms="0.4" ml="6"  ss="skid7">
+		<curves>
+			<curve from="0:2" ctl0="3:2" ctl1="6:5"  to="6:8" />
+		</curves>
+	</metatile>
+	<metatile id="t16" h="12" v="12" title="3x3 Curve Dirt" type="track"  rv="5" spinValue="7"  ms="0.4" ml="7"  ss="skid7">
+		<curves>
+			<curve from="0:2" ctl0="7:2" ctl1="10:5"  to="10:12" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="0" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="2" />
+		</curves>
+	</metatile>
+	<metatile id="t17" h="16" v="16" title="4x4 Curve Dirt" type="track"  rv="5" spinValue="4"  ms="0.4" ml="8"  ss="skid7">
+		<curves>
+			<curve from="0:2" ctl0="6:2" ctl1="14:10"  to="14:16" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="1" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="3" />
+		</curves>
+	</metatile>
+
+
+	<metatile id="t18" h="4" v="4" title="1x1 Curve Dirt" type="track"  rv="5"  ms="0.4" ml="10"  ss="skid7" spinValue="8">
+		<curves>
+			<curve from="0:2" ctl0="1:2" ctl1="2:3"  to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t19"  h="4" v="4" title="1x1 Straight Dirt" type="track"  rv="5"  ms="0.4"  ss="skid7" spinValue="8" >
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t23" h="8" v="8" title="2x2 Curve Dirt" type="track"  rv="5"  ms="0.4" ml="6" ss="skid7" spinValue="10" >
+		<curves>
+			<curve from="0:2" ctl0="3:2" ctl1="6:5"  to="6:8" />
+		</curves>
+	</metatile>
+	<metatile id="t24" h="12" v="12" title="3x3 Curve Dirt" type="track"  rv="5"  ms="0.4" ml="7"  ss="skid7" spinValue="7">
+		<curves>
+			<curve from="0:2" ctl0="7:2" ctl1="10:5"  to="10:12" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="0" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="2" />
+		</curves>
+	</metatile>
+	<metatile id="t25" h="16" v="16" title="4x4 Curve Dirt" type="track"  rv="5"  ms="0.4" ml="8"  ss="skid7" spinValue="4">
+		<curves>
+			<curve from="0:2" ctl0="6:2" ctl1="14:10"  to="14:16" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="1" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="3" />
+		</curves>
+	</metatile>
+
+
+	<metatile id="t26" overrideID="g1:t34" h="4" v="4" title="1x1 Curve Ice" type="track"  spinValue="6" ml="18"   ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="1:2" ctl1="2:3"  to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t27"  overrideID="g1:t35"  h="4" v="4" title="1x1 Straight Ice" type="track"  spinValue="10" ml="6"   ss="skid6">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t31"  overrideID="g1:t36"  h="8" v="8" title="2x2 Curve Ice" type="track"  spinValue="6" ml="10"  ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="3:2" ctl1="6:5"  to="6:8" />
+		</curves>
+	</metatile>
+	<metatile id="t32"  overrideID="g1:t37"  h="12" v="12" title="3x3 Curve Ice" type="track"  spinValue="5" ml="12"  ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="7:2" ctl1="10:5"  to="10:12" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="0" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="2" />
+		</curves>
+	</metatile>
+	<metatile id="t33"  overrideID="g1:t38"  h="16" v="16" title="4x4 Curve Ice" type="track"  spinValue="3" ml="14"  ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="6:2" ctl1="14:10"  to="14:16" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="1" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="3" />
+		</curves>
+	</metatile>
+
+
+
+	<metatile id="t34" h="4" v="4" title="1x1 Curve Ice On Grass" type="track"  spinValue="6" ml="18"   ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="1:2" ctl1="2:3"  to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t35"  h="4" v="4" title="1x1 Straight Ice On Grass" type="track"  spinValue="10" ml="6"   ss="skid6">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+	<metatile id="t36" h="8" v="8" title="2x2 Curve Ice On Grass" type="track"  spinValue="6" ml="10"  ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="3:2" ctl1="6:5"  to="6:8" />
+		</curves>
+	</metatile>
+	<metatile id="t37" h="12" v="12" title="3x3 Curve Ice On Grass" type="track"  spinValue="5" ml="12"  ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="7:2" ctl1="10:5"  to="10:12" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="0" />
+			<curve from="0:2" ctl0="5:2" ctl1="10:7"  to="10:12" override="2" />
+		</curves>
+	</metatile>
+	<metatile id="t38" h="16" v="16" title="4x4 Curve Ice On Grass" type="track"  spinValue="3" ml="14"  ss="skid6">
+		<curves>
+			<curve from="0:2" ctl0="6:2" ctl1="14:10"  to="14:16" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="1" />
+			<curve from="0:2" ctl0="10:2" ctl1="14:6"  to="14:16" override="3" />
+		</curves>
+	</metatile>
+
+
+	<metatile id="t40"  h="4" v="4" title="1x1 Dirt-Ice Blend" type="track"  ss="skid6">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+
+	<metatile id="t41"  h="4" v="4" title="1x1 Dirt-Tarmac Blend 1" type="track"  ss="skid7">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+
+	<metatile id="t42"  h="4" v="4" title="1x1 Dirt-Tarmac Blend 2" type="track"  ss="skid7">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+
+	<metatile id="t43"  h="4" v="4" title="1x1 Ice-Tarmac Blend" type="track"  ss="skid6">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+
+	<metatile id="t44"  h="4" v="4" title="1x1 Ice-Tarmac Blend" type="track"  ss="skid6">
+		<curves>
+			<curve from="2:0" ctl0="2:1.33333" ctl1="2:2.66666" to="2:4" />
+		</curves>
+	</metatile>
+
+
+</metatiles>

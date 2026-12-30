@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<horns>
+	<horn id="h1" title="Alarm Clock" 						/>
+	<horn id="h2" title="Baby"								/>
+	<horn id="h3" title="Bicycle" 							/>
+	<horn id="h4" title="Big Buzzer" 						/>
+	<horn id="h5" title="Big Tug"	 						/>
+	<horn id="h6" title="Birdy Birdy" 						/>
+	<horn id="h7" title="Bloop"								/>
+	<horn id="h8" title="Boing" 							/>
+	<horn id="h9" title="Bridge" 							/>
+	<horn id="h10" title="Buzzer"	 						/>
+
+	<horn id="h11" title="Car Horn 1" 						/>
+	<horn id="h12" title="Car Horn 2"						/>
+	<horn id="h13" title="Car Lock" 						/>
+	<horn id="h14" title="Cartoon 1"						/>
+	<horn id="h15" title="Cartoon 2"						/>
+	<horn id="h16" title="Cat" 								/>
+	<horn id="h17" title="Cellphone"						/>
+	<horn id="h18" title="Choo Choo"						/>
+	<horn id="h19" title="Clown" 							/>
+	<horn id="h20" title="Cow"	 							/>
+
+	<horn id="h21" title="Donkey Car" 						/>
+	<horn id="h22" title="Drop Alarm"						/>
+	<horn id="h23" title="Drop Shop" 						/>
+	<horn id="h24" title="Duck"								/>
+	<horn id="h25" title="Fire"								/>
+	<horn id="h26" title="Fire Alarm" 						/>
+	<horn id="h27" title="French Police"					/>
+	<horn id="h28" title="Giant Squirrel"					/>
+	<horn id="h29" title="Giggle" 							/>
+	<horn id="h30" title="Grand Father Clock"	 			/>
+
+	<horn id="h31" title="Horn 3" 							/>
+	<horn id="h32" title="Horn 4"							/>
+	<horn id="h33" title="Horn 5" 							/>
+	<horn id="h34" title="Horn 6"							/>
+	<horn id="h35" title="Horn 7"							/>
+	<horn id="h36" title="Horn 8" 							/>
+	<horn id="h37" title="Horn 9"							/>
+	<horn id="h38" title="Horn 10"							/>
+	<horn id="h39" title="Horn 11" 							/>
+	<horn id="h40" title="Horn 12"	 						/>
+
+	<horn id="h41" title="Horn 13" 							/>
+	<horn id="h42" title="Horn 14"							/>
+	<horn id="h43" title="Horn 15" 							/>
+	<horn id="h44" title="Horn 16"							/>
+	<horn id="h45" title="Hotline"							/>
+	<horn id="h46" title="Human 1" 							/>
+	<horn id="h47" title="Human 2"							/>
+	<horn id="h48" title="Human 3"							/>
+	<horn id="h49" title="Human 4" 							/>
+	<horn id="h50" title="Human	5"	 						/>
+
+	<horn id="h51" title="Human 6" 							/>
+	<horn id="h52" title="Kettle"							/>
+	<horn id="h53" title="Lion" 							/>
+	<horn id="h54" title="Monkey 1"							/>
+	<horn id="h55" title="Monkey 2"							/>
+	<horn id="h56" title="Monkey 3" 						/>
+	<horn id="h57" title="Monkey 4"							/>
+	<horn id="h58" title="Monkey 5"							/>
+	<horn id="h59" title="Monkey 6" 						/>
+	<horn id="h60" title="Monster"	 						/>
+
+	<horn id="h61" title="Party Blow" 						/>
+	<horn id="h62" title="Penquin"							/>
+	<horn id="h63" title="Sabre Toothed Cow"				/>
+	<horn id="h64" title="Sci Fi Ray"						/>
+	<horn id="h65" title="Sheep"							/>
+	<horn id="h66" title="Sleigh"	 						/>
+	<horn id="h67" title="Squeak"							/>
+	<horn id="h68" title="Streamer"							/>
+	<horn id="h69" title="Tom Toms" 						/>
+	<horn id="h70" title="Toy Call"	 						/>
+
+	<horn id="h71" title="Toy Laser" 						/>
+	<horn id="h72" title="Toy Ref"							/>
+	<horn id="h73" title="Toy Whistle"						/>
+	<horn id="h74" title="Tug"								/>
+	<horn id="h75" title="Twin Tone"						/>
+	<horn id="h76" title="UFO"	 							/>
+	<horn id="h77" title="UFO 2"							/>
+	<horn id="h78" title="Whizzz"							/>
+	<horn id="h79" title="Wolfy" 							/>
+</horns>

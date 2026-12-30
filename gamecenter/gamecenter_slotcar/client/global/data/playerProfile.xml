@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playerProfile>
+	<playerData>
+		<name>AceChris1973</name>
+		<gameCredits>2140</gameCredits>
+	</playerData>
+	<inventory>
+		<cars>
+			<car id="pic1" carID="c14" styleID="s1" slotID="sl1" particlesID="s1" flagID="s1" hornID="h2" 	/>
+		</cars>
+		<powerups>
+			<powerup id="pipu1" powerUpID="pu2" />
+			<powerup id="pipu2" powerUpID="pu4" />			
+			<powerup id="pipu3" powerUpID="pu4" />			
+			<powerup id="pipu4" powerUpID="pu4" />			
+			<powerup id="pipu5" powerUpID="pu2" />			
+			<powerup id="pipu6" powerUpID="pu2" />			
+			<powerup id="pipu7" powerUpID="pu3" />			
+			<powerup id="pipu8" powerUpID="pu3" />			
+			<powerup id="pipu9" powerUpID="pu3" />			
+			<powerup id="pipu10" powerUpID="pu4" />			
+			<powerup id="pipu11" powerUpID="pu1" />			
+			<powerup id="pipu12" powerUpID="pu1" />			
+			<powerup id="pipu13" powerUpID="pu5" />			
+			<powerup id="pipu14" powerUpID="pu5" />			
+			<powerup id="pipu15" powerUpID="pu5" />			
+			<powerup id="pipu16" powerUpID="pu2" />			
+			<powerup id="pipu17" powerUpID="pu1" />			
+		</powerups>
+		<slots>
+			<slot	id="sl1" />
+			<slot	id="sl2" />
+			<slot	id="sl3" />
+		</slots>
+	</inventory>
+</playerProfile>

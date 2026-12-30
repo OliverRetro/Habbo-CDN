@@ -1,0 +1,591 @@
+<?xml version="1.0"?>
+<!--
+  GOT-ITEM - played when getting an item [general]
+  GOT-ITEM-xxx - sound played when getting a particular item with id of xxx
+  TEST  -   the sound used for adjusting volume
+
+
+ID's 	engine01 = cadiliac
+	engine02 = dune buggy
+	engine03 = kart
+	engine04 = mini
+	engine05 = muscle
+	engine06 = old ford
+	engine07 = segway
+	engine08 = tank
+	engine09 = tractor
+	engine10 = campa van
+	engine11 = tuk tuk
+	engine12 = duck
+
+	Horn(n) = car horns
+
+	menu_move = cursor horizontal move on menu
+	menu_move_2 = cursor vertical move on menu
+	menu_negative = move back screen or cancel
+	menu_postive = move forward or select
+
+	other
+
+-->
+<sounds>
+
+
+
+  <key id="c1"> 
+    <sound file="assets/audio/cars/engine01.mp3" isPitchable="true" />
+  </key>
+
+  <key id="c2">
+    <sound file="assets/audio/cars/engine02.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c3">
+    <sound file="assets/audio/cars/engine03.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c4">
+    <sound file="assets/audio/cars/engine04.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c5">
+    <sound file="assets/audio/cars/engine05.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c6">
+    <sound file="assets/audio/cars/engine06.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c7">
+    <sound file="assets/audio/cars/engine07.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c8">
+    <sound file="assets/audio/cars/engine08.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c9">
+    <sound file="assets/audio/cars/engine09.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c10">
+    <sound file="assets/audio/cars/engine10.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c11">
+    <sound file="assets/audio/cars/engine11.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c12">
+    <sound file="assets/audio/cars/engine12.mp3"  isPitchable="true"  />
+  </key>
+
+  <key id="c13">
+    <sound file="assets/audio/cars/engine12.mp3" isPitchable="true"  />
+  </key>
+
+  <key id="c14">
+    <sound file="assets/audio/cars/engine12.mp3"  isPitchable="true" />
+  </key>
+
+  <key id="h1">
+    <sound file="assets/audio/horns/alarmclock.mp3" />
+  </key>
+  
+  <key id="h2">
+    <sound file="assets/audio/horns/baby.mp3" />
+  </key>
+  
+  <key id="h3">
+    <sound file="assets/audio/horns/bicycle.mp3" />
+  </key>
+  
+  <key id="h4">
+    <sound file="assets/audio/horns/bigbuzzer.mp3" />
+  </key>
+  
+  <key id="h5">
+    <sound file="assets/audio/horns/bigtug.mp3" />
+  </key>
+
+  <key id="h6">
+    <sound file="assets/audio/horns/birdybirdy.mp3" />
+  </key>
+
+  <key id="h7">
+    <sound file="assets/audio/horns/bloop.mp3" />
+  </key>
+
+  <key id="h8">
+    <sound file="assets/audio/horns/boing.mp3" />
+  </key>
+
+  <key id="h9">
+    <sound file="assets/audio/horns/bridge.mp3" />
+  </key>
+
+  <key id="h10">
+    <sound file="assets/audio/horns/buzzer.mp3" />
+  </key>
+
+  <key id="h11">
+    <sound file="assets/audio/horns/carhorn1.mp3" />
+  </key>
+
+  <key id="h12">
+    <sound file="assets/audio/horns/carhorn2.mp3" />
+  </key>
+
+  <key id="h13">
+    <sound file="assets/audio/horns/carlock.mp3" />
+  </key>
+
+  <key id="h14">
+    <sound file="assets/audio/horns/cartoon.mp3" />
+  </key>
+
+  <key id="h15">
+    <sound file="assets/audio/horns/cartoon2.mp3" />
+  </key>
+
+  <key id="h16">
+    <sound file="assets/audio/horns/cat.mp3" />
+  </key>
+
+  <key id="h17">
+    <sound file="assets/audio/horns/cellphone.mp3" />
+  </key>
+
+  <key id="h18">
+    <sound file="assets/audio/horns/choochoo.mp3" />
+  </key>
+
+  <key id="h19">
+    <sound file="assets/audio/horns/clown.mp3" />
+  </key>
+
+  <key id="h20">
+    <sound file="assets/audio/horns/cow.mp3" />
+  </key>
+
+  <key id="h21">
+    <sound file="assets/audio/horns/donkeycar.mp3" />
+  </key>
+
+  <key id="h22">
+    <sound file="assets/audio/horns/dropalarm.mp3" />
+  </key>
+
+  <key id="h23">
+    <sound file="assets/audio/horns/dropshop.mp3" />
+  </key>
+
+  <key id="h24">
+    <sound file="assets/audio/horns/duck.mp3" />
+  </key>
+
+  <key id="h25">
+    <sound file="assets/audio/horns/fire.mp3" />
+  </key>
+
+  <key id="h26">
+    <sound file="assets/audio/horns/firealarm.mp3" />
+  </key>
+
+  <key id="h27">
+    <sound file="assets/audio/horns/frenchpolice.mp3" />
+  </key>
+
+  <key id="h28">
+    <sound file="assets/audio/horns/giant_squirrel.mp3" />
+  </key>
+
+  <key id="h29">
+    <sound file="assets/audio/horns/giggle.mp3" />
+  </key>
+
+  <key id="h30">
+    <sound file="assets/audio/horns/grandfatherclock.mp3" />
+  </key>
+
+  <key id="h31">
+    <sound file="assets/audio/horns/horn3.mp3" />
+  </key>
+
+  <key id="h32">
+    <sound file="assets/audio/horns/horn4.mp3" />
+  </key>
+
+  <key id="h33">
+    <sound file="assets/audio/horns/horn5.mp3" />
+  </key>
+
+  <key id="h34">
+    <sound file="assets/audio/horns/horn6.mp3" />
+  </key>
+
+  <key id="h35">
+    <sound file="assets/audio/horns/horn7.mp3" />
+  </key>
+
+  <key id="h36">
+    <sound file="assets/audio/horns/horn8.mp3" />
+  </key>
+
+  <key id="h37">
+    <sound file="assets/audio/horns/horn9.mp3" />
+  </key>
+
+  <key id="h38">
+    <sound file="assets/audio/horns/horn10.mp3" />
+  </key>
+
+  <key id="h39">
+    <sound file="assets/audio/horns/horn11.mp3" />
+  </key>
+
+  <key id="h40">
+    <sound file="assets/audio/horns/horn12.mp3" />
+  </key>
+
+  <key id="h41">
+    <sound file="assets/audio/horns/horn13.mp3" />
+  </key>
+
+  <key id="h42">
+    <sound file="assets/audio/horns/horn14.mp3" />
+  </key>
+
+  <key id="h43">
+    <sound file="assets/audio/horns/horn15.mp3" />
+  </key>
+
+  <key id="h44">
+    <sound file="assets/audio/horns/horn16.mp3" />
+  </key>
+
+  <key id="h45">
+    <sound file="assets/audio/horns/hotline.mp3" />
+  </key>
+
+  <key id="h46">
+    <sound file="assets/audio/horns/human1.mp3" />
+  </key>
+
+  <key id="h47">
+    <sound file="assets/audio/horns/human2.mp3" />
+  </key>
+
+  <key id="h48">
+    <sound file="assets/audio/horns/human3.mp3" />
+  </key>
+
+  <key id="h49">
+    <sound file="assets/audio/horns/human4.mp3" />
+  </key>
+
+  <key id="h50">
+    <sound file="assets/audio/horns/human5.mp3" />
+  </key>
+
+  <key id="h51">
+    <sound file="assets/audio/horns/human6.mp3" />
+  </key>
+
+  <key id="h52">
+    <sound file="assets/audio/horns/kettle.mp3" />
+  </key>
+
+  <key id="h53">
+    <sound file="assets/audio/horns/lion.mp3" />
+  </key>
+
+  <key id="h54">
+    <sound file="assets/audio/horns/monkey1.mp3" />
+  </key>
+
+  <key id="h55">
+    <sound file="assets/audio/horns/monkey2.mp3" />
+  </key>
+
+  <key id="h56">
+    <sound file="assets/audio/horns/monkey3.mp3" />
+  </key>
+
+  <key id="h57">
+    <sound file="assets/audio/horns/monkey4.mp3" />
+  </key>
+
+  <key id="h58">
+    <sound file="assets/audio/horns/monkey5.mp3" />
+  </key>
+
+  <key id="h59">
+    <sound file="assets/audio/horns/monkey6.mp3" />
+  </key>
+
+  <key id="h60">
+    <sound file="assets/audio/horns/monster.mp3" />
+  </key>
+
+  <key id="h61">
+    <sound file="assets/audio/horns/partyblow.mp3" />
+  </key>
+
+  <key id="h62">
+    <sound file="assets/audio/horns/penguin.mp3" />
+  </key>
+
+  <key id="h63">
+    <sound file="assets/audio/horns/sabre_toothed_cow.mp3" />
+  </key>
+
+  <key id="h64">
+    <sound file="assets/audio/horns/scfi_ray.mp3" />
+  </key>
+
+  <key id="h65">
+    <sound file="assets/audio/horns/sheep.mp3" />
+  </key>
+
+  <key id="h66">
+    <sound file="assets/audio/horns/sleigh.mp3" />
+  </key>
+
+  <key id="h67">
+    <sound file="assets/audio/horns/squeak.mp3" />
+  </key>
+
+  <key id="h68">
+    <sound file="assets/audio/horns/streamer.mp3" />
+  </key>
+
+  <key id="h69">
+    <sound file="assets/audio/horns/tomtoms.mp3" />
+  </key>
+
+  <key id="h70">
+    <sound file="assets/audio/horns/toycall.mp3" />
+  </key>
+
+  <key id="h71">
+    <sound file="assets/audio/horns/toylaser.mp3" />
+  </key>
+
+  <key id="h72">
+    <sound file="assets/audio/horns/toyref.mp3" />
+  </key>
+
+  <key id="h73">
+    <sound file="assets/audio/horns/toywhistle.mp3" />
+  </key>
+
+  <key id="h74">
+    <sound file="assets/audio/horns/tug.mp3" />
+  </key>
+
+  <key id="h75">
+    <sound file="assets/audio/horns/twintone.mp3" />
+  </key>
+
+  <key id="h76">
+    <sound file="assets/audio/horns/ufo.mp3" />
+  </key>
+
+  <key id="h77">
+    <sound file="assets/audio/horns/ufo2.mp3" />
+  </key>
+
+  <key id="h78">
+    <sound file="assets/audio/horns/whiz.mp3" />
+  </key>
+
+  <key id="h79">
+    <sound file="assets/audio/horns/wolfy.mp3" />
+  </key>
+
+  <key id="menu1">
+    <sound file="assets/audio/menu/menu_move.mp3" />
+  </key>
+
+  <key id="menu2">
+    <sound file="assets/audio/menu/menu_move_2.mp3" />
+  </key>
+
+  <key id="menu3">
+    <sound file="assets/audio/menu/menu_negative.mp3" />
+  </key>
+
+  <key id="menu4">
+    <sound file="assets/audio/menu/menu_positive.mp3" />
+  </key>
+
+  <key id="countdown_beep">
+    <sound file="assets/audio/other/countdown_beep.mp3" />
+  </key>
+
+  <key id="countdown_go">
+    <sound file="assets/audio/other/countdown_go.mp3" />
+  </key>
+
+  <key id="crowd_booo_loop">
+    <sound file="assets/audio/other/crowd_booo_loop.mp3" />
+  </key>
+
+  <key id="crowd_cheering_loop">
+    <sound file="assets/audio/other/crowd_cheering_loop.mp3" />
+  </key>
+
+  <key id="crowd_loop">
+    <sound file="assets/audio/other/crowd_loop.mp3" />
+  </key>
+
+  <key id="explo1">
+    <sound file="assets/audio/powers/explosion_1.mp3" />
+  </key>
+
+  <key id="explo2">
+    <sound file="assets/audio/powers/explosion_2.mp3" />
+  </key>
+
+  <key id="explo3">
+    <sound file="assets/audio/powers/explosion_3.mp3" />
+  </key>
+
+  <key id="explo4">
+    <sound file="assets/audio/powers/explosion_4.mp3" />
+  </key>
+
+  <key id="power1">
+    <sound file="assets/audio/powers/glue_splat.mp3" />
+  </key>
+
+  <key id="power2">
+    <sound file="assets/audio/powers/power_autopilot.mp3" />
+  </key>
+
+  <key id="power3">
+    <sound file="assets/audio/powers/power_flashbang.mp3" />
+  </key>
+
+  <key id="power4">
+    <sound file="assets/audio/powers/power_landmine.mp3" />
+  </key>
+
+  <key id="power5">
+    <sound file="assets/audio/powers/power_missile.mp3" />
+  </key>
+
+  <key id="power6">
+    <sound file="assets/audio/powers/power_nitro.mp3" />
+  </key>
+
+  <key id="power7">
+    <sound file="assets/audio/powers/power_rocket.mp3" />
+  </key>
+
+  <key id="power8">
+    <sound file="assets/audio/powers/power_teleport.mp3" />
+  </key>
+
+  <key id="skid1">
+    <sound file="assets/audio/skid/one_shot_car_burnstart.mp3" />
+  </key>
+
+  <key id="skid2">
+    <sound file="assets/audio/skid/one_shot_skid.mp3" />
+  </key>
+
+  <key id="skid3">
+    <sound file="assets/audio/skid/one_shot_skid_2.mp3" />
+  </key>
+
+  <key id="skid4">
+    <sound file="assets/audio/skid/one_shot_slide_earth.mp3" />
+  </key>
+
+  <key id="skid5">
+    <sound file="assets/audio/skid/one_shot_slide_gravel.mp3" />
+  </key>
+
+  <key id="skid6">
+    <sound file="assets/audio/skid/one_shot_slide_ice.mp3" />
+  </key>
+
+  <key id="skid7">
+    <sound file="assets/audio/skid/one_shot_slide_sand.mp3" />
+  </key>
+
+  <key id="skid8">
+    <sound file="assets/audio/skid/skid_loop_1.mp3" />
+  </key>
+
+  <key id="skid9">
+    <sound file="assets/audio/skid/skid_loop_2.mp3" />
+  </key>
+
+  <key id="skid10">
+    <sound file="assets/audio/skid/skid_loop_3.mp3" />
+  </key>
+
+  <key id="spin1">
+    <sound file="assets/audio/skid/spin_01.mp3" />
+  </key>
+
+  <key id="spin2">
+    <sound file="assets/audio/skid/spin_02.mp3" />
+  </key>
+
+  <key id="spin3">
+    <sound file="assets/audio/skid/spin_03.mp3" />
+  </key>
+
+  <key id="spin4">
+    <sound file="assets/audio/skid/spin_04.mp3" />
+  </key>
+
+  <key id="vo1">
+    <sound file="assets/audio/vo/start_1.mp3" />
+  </key>
+
+  <key id="vo2">
+    <sound file="assets/audio/vo/start_2.mp3" />
+  </key>
+
+  <key id="vo3">
+    <sound file="assets/audio/vo/start_3.mp3" />
+  </key>
+
+  <key id="vo4">
+    <sound file="assets/audio/vo/start_go.mp3" />
+  </key>
+
+  <key id="vo5">
+    <sound file="assets/audio/vo/welcome.mp3" />
+  </key>
+
+  <key id="spinduck">
+    <sound file="assets/audio/spin/duck.mp3" />
+  </key>
+
+  <key id="spinduck1">
+    <sound file="assets/audio/spin/duck_1.mp3" />
+  </key>
+
+  <key id="spintone">
+    <sound file="assets/audio/spin/spin_tone.mp3" />
+  </key>
+
+  <key id="spinwin">
+    <sound file="assets/audio/spin/spin_win.mp3" />
+  </key>
+
+  <key id="spinwhoosh">
+    <sound file="assets/audio/spin/spin_woosh.mp3" />
+  </key>
+
+  <key id="spinbar">
+    <sound file="assets/audio/spin/spin_bar.mp3" />
+  </key>
+
+</sounds>

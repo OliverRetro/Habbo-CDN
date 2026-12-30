@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<resources>
+
+	<resource  
+		id		=	'CANS'
+		type	=	'zip'
+		src		=	'global/assets/game/colors/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'PARTICLES'
+		type	=	'zip'
+		src		=	'global/assets/game/fx/all/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'FX'
+		type	=	'zip'
+		src		=	'global/assets/game/fx/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'FLAGS'
+		type	=	'zip'
+		src		=	'global/assets/game/flags/all/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'CARS'
+		type	=	'zip'
+		src		=	'global/assets/game/cars/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'MISC'
+		type	=	'zip'
+		src		=	'global/assets/game/misc/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'TRACK'
+		type	=	'zip'
+		src		=	'global/assets/game/metatiles/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'SCENERY'
+		type	=	'zip'
+		src		=	'global/assets/game/scenery/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'GROUND'
+		type	=	'zip'
+		src		=	'global/assets/game/ground/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'POWERUP'
+		type	=	'zip'
+		src		=	'global/assets/game/powerup/data.zip'
+		preload	=	'1'
+	/>
+
+	<resource  
+		id		=	'CARPAINT'
+		type	=	'zip'
+		src		=	'global/assets/game/car/surface256/data.zip'
+		preload	=	'1'
+	/>
+
+</resources>

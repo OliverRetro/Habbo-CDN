@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<powerups>
+	<powerup id="pu1" title="Speed Boost" 		cost="20"	description="Gives you that extra boost when you need it." />
+	<powerup id="pu2" title="Glue" 				cost="30" 	description="Give the car behind a sticky spin out."/>
+	<powerup id="pu3" title="Mine" 				cost="40" 	description="Leave a little gift for someone" />
+	<powerup id="pu4" title="Missile" 			cost="50" 	description="Take out the guy in front."/>
+	<powerup id="pu5" title="Rocket" 			cost="60" 	description="Point and Shoot satisfaction." />
+	<powerup id="pu6" title="Auto Pilot" 		cost="70" 	description="Sit back and take your hands off the wheel" />
+	<powerup id="pu7" title="Grip" 				cost="70" 	description="Stick to the road, corner on rails" />
+</powerups>
